@@ -1,60 +1,65 @@
 :root {
-  --font-body: Lora, Helvetica, sans-serif;
-  --font-headline: Cinzel, sans-serif;
-  /* colors */
-  --primary-color: #4A251F;
-  --secondary-color: #EFE4D2;
-  --accent-color: #C56441;
-  --accent-color: #2C4045;
+    --font-body: Lora, Helvetica, sans-serif;
+    --font-headline: Cinzel, sans-serif;
+    /* colors */
+    --primary-color: #4A251F;
+    --secondary-color: #EFE4D2;
+    --accent-color: #C56441;
+    --second-accent-color: #2C4045;
 
-  /* sizes */
-  --font-base: 18px;
-  --small-font: 0.8em;
-  --large-font: 1.2em;k
+    /* sizes */
+    --font-base: 18px;
+    --small-font: 0.8em;
+    --large-font: 1.2em;
+}
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: var(--font-body);
-  font-size: var(--font-base);
-  color: var(--dark-grey);
+    font-family: var(--font-body);
+    font-size: var(--font-base);
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+}
+
+a {
+    color: var(--accent-color);
 }
 
 img {
-  max-width: 100%;
+    max-width: 100%;
 }
 
 header {
-  display: flex;
-  justify-content: space-between;
-  padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
 }
 
 p {
-  padding: 0.75rem;
+    padding: 0.75rem;
 }
 
 .alert-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem;
 }
 
 .hero {
-  position: relative;
+    position: relative;
 }
 
 .hero .logo {
-  position: absolute;
-  left: calc(50% - 60px);
-  bottom: -15px;
-  background-color: white;
+    position: absolute;
+    left: calc(50% - 60px);
+    bottom: -15px;
+    background-color: white;
 }
 
 /* utility classes */
-}
