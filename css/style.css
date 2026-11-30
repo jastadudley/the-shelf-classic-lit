@@ -30,6 +30,11 @@ a {
     color: var(--secondary-color);
 }
 
+nav a {
+    padding: 0.5rem;
+    display: inline-block;
+}
+
 h1, h2, h3 {
     font-family: var(--font-headline);
 }
