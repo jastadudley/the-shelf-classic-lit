@@ -1,6 +1,6 @@
 :root {
-    --font-body: Lora, Helvetica, sans-serif;
-    --font-headline: Cinzel, sans-serif;
+    --font-body: Lora, serif;
+    --font-headline: Cinzel, serif;
     /* colors */
     --primary-color: #4A251F;
     --secondary-color: #EFE4D2;
@@ -27,7 +27,11 @@ body {
 }
 
 a {
-    color: var(--accent-color);
+    color: var(--secondary-color);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headline);
 }
 
 img {
