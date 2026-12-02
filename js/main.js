@@ -17,3 +17,18 @@ form.addEventListener("submit", async (event) => {
     currentBooks = books;
     results.innerHTML = books.map((book, index) => `<li><button type="button" data-index="${index}">${book.title}</button></li>`).join("");
 });
+
+results.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) {
+        return;
+    }
+    const book = currentBooks[button.dataset.index];
+
+    details.innerHTML = `
+    <h2>${book.title}</h2>
+    <p>${book.author_name[0]}</p>
+    <p>${book.first_publish_year}</p>
+    <img src="https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg" alt="Cover of ${book.title}.">
+    `;
+});
