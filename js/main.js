@@ -25,7 +25,7 @@ results.addEventListener("click", async (event) => {
         return;
     }
     const book = currentBooks[button.dataset.index];
-    const summary = await getWikiSummary(book.title);
+    const summary = await getWikiSummary(book.title) || "No Wikipedia summary found for this book."; // Error handling
 
     details.innerHTML = `
     <h2>${book.title}</h2>
@@ -33,6 +33,6 @@ results.addEventListener("click", async (event) => {
     <p>${book.first_publish_year}</p>
     <img src="https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg" alt="Cover of ${book.title}.">
     <h3>From Wikipedia</h3>
-    <p>${summary}</p>
+    <p class="wiki-summary"> ${summary}</p>
     `;
 });

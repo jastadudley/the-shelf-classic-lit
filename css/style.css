@@ -53,6 +53,11 @@ p {
     padding: 0.75rem;
 }
 
+/* Wiki Summary styling */
+.wiki-summary {
+    white-space: pre-line;
+}
+
 .alert-list {
     display: flex;
     flex-direction: column;
