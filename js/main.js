@@ -5,6 +5,7 @@ const form = document.querySelector("#search-form");
 const input = document.querySelector("#search-input");
 const results = document.querySelector("#search-results");
 const details = document.querySelector("#book-details");
+const hero = document.querySelector(".hero");
 
 let currentBooks = [];
 
@@ -36,3 +37,21 @@ results.addEventListener("click", async (event) => {
     <p class="wiki-summary"> ${summary}</p>
     `;
 });
+
+/* Pull Featured books from json */
+/* Display detail about each featured book */
+async function loadFeatured() {
+    try {
+        const response = await fetch(`./json/featured-books.json`);
+        if (!response.ok) {
+            throw new Error(`Json error! Status: ${response.status}`);
+        }
+        const featuredBooks = await response.json();
+        console.log(featuredBooks);
+    }
+    catch (error) {
+        console.error("There was a problem fetching the featured books:", error);
+    }
+};
+
+loadFeatured();

@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Fight Club",
+    "author": "Chuck Palahniuk",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "United States",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": false,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "United States",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": false,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "Ireland/ England",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "France",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": false,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "United States",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "A Brave New World",
+    "author": "Aldous Huxley",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "England",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "Hamlet",
+    "author": "William Shakespear",
+    "year": 1850,
+    "genre": "Tragedy, Drama",
+    "pages": 320,
+    "country": "England",
+    "coverId": 12345678,
+    "themes": ["Revenge", "moral", "corruption", "madness", "mortality", "indecision"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "year": 1850,
+    "genre": "Gothic Fiction, Romance",
+    "pages": 320,
+    "country": "England",
+    "coverId": 12345678,
+    "themes": ["Obsessive love", "revenge", "social class", "generational trauma"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "East of Eaden",
+    "author": "John Steinbeck",
+    "year": 1850,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "United States",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  },
+  {
+    "title": "Carmilla",
+    "author": "Sheridan Le Fanu",
+    "year": 1872,
+    "genre": "Gothic",
+    "pages": 320,
+    "country": "Ireland",
+    "coverId": 12345678,
+    "themes": ["memory", "ambition", "loss"],
+    "isPublicDomain": true,
+    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+  }
+]
