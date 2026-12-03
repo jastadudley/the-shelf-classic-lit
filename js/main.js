@@ -8,6 +8,7 @@ const details = document.querySelector("#book-details");
 const hero = document.querySelector(".hero");
 
 let currentBooks = [];
+let currentFeatured;
 
 form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -44,10 +45,20 @@ async function loadFeatured() {
     try {
         const response = await fetch(`./json/featured-books.json`);
         if (!response.ok) {
-            throw new Error(`Json error! Status: ${response.status}`);
+            throw new Error(`Json error! Status: ${response.status}`); // Error handling
         }
         const featuredBooks = await response.json();
-        console.log(featuredBooks);
+        const monthIndex = new Date().getMonth();
+        const featuredBook = featuredBooks[monthIndex % featuredBooks.length];
+        hero.innerHTML = `
+        <h2>Featured Book of the Month</h2>
+        <p>${featuredBook.title}</p>
+        <p>${featuredBook.author}</p>
+        <p>${featuredBook.year}</p>
+        <img src="https://covers.openlibrary.org/b/id/${featuredBook.coverId}-M.jpg" alt="Cover of ${featuredBook.title}.">
+        <p>${featuredBook.whyItMatters}</p>
+        <button type="button">Learn more</button>
+        `;
     }
     catch (error) {
         console.error("There was a problem fetching the featured books:", error);
