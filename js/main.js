@@ -21,6 +21,8 @@ form.addEventListener("submit", async (event) => {
     results.innerHTML = books.map((book, index) => `<li><button type="button" data-index="${index}">${book.title}</button></li>`).join("");
 });
 
+// Pull searched book info
+// Display selected book details 
 results.addEventListener("click", async (event) => {
     const button = event.target.closest("button");
     if (!button) {
@@ -39,8 +41,8 @@ results.addEventListener("click", async (event) => {
     `;
 });
 
-/* Pull Featured books from json */
-/* Display detail about each featured book */
+// Pull Featured books from json
+// Display detail about each featured book
 async function loadFeatured() {
     try {
         const response = await fetch(`./json/featured-books.json`);
@@ -50,6 +52,7 @@ async function loadFeatured() {
         const featuredBooks = await response.json();
         const monthIndex = new Date().getMonth();
         const featuredBook = featuredBooks[monthIndex % featuredBooks.length];
+        currentFeatured = featuredBook; // Load featured book
         hero.innerHTML = `
         <h2>Featured Book of the Month</h2>
         <p>${featuredBook.title}</p>
@@ -66,3 +69,16 @@ async function loadFeatured() {
 };
 
 loadFeatured();
+
+hero.addEventListener("click", async (event) => {
+    const button = event.target.closest("button");
+    if (!button) {
+        return;
+    }
+    const summary = await getWikiSummary(currentFeatured.title) || "No Wikipedia summary found for this book.";
+    details.innerHTML = `
+    <h2>${currentFeatured.title}</h2>
+    <h3>From Wikipedia</h3>
+    <p class="wiki-summary">${summary}</p>
+    `;
+});

@@ -2,121 +2,174 @@
   {
     "title": "Fight Club",
     "author": "Chuck Palahniuk",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1996,
+    "genre": "Transgressive/ Satirical fiction",
+    "pages": 210,
     "country": "United States",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
+    "themes": [
+      "masculinity",
+      "consumerism",
+      "identity",
+      "self-distruction"
+    ],
     "isPublicDomain": false,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "Fight Club captures the rage of being promised a life you were never going to get. It's fantastically written, with dry, violent humor, an unreliable narrator, and a selfish fuel that makes you want to burn down everything you were never allowed to have. Read it closely and it teaches you to question whoever is telling the story, because the rebellion it sells you turns into just another cult."
   },
   {
     "title": "Fahrenheit 451",
     "author": "Ray Bradbury",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1953,
+    "genre": "Dystopian/ sci-fi",
+    "pages": 250,
     "country": "United States",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
+    "themes": [
+      "censorship",
+      "conformity",
+      "mass media",
+      "Teh value of books"
+    ],
     "isPublicDomain": false,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": " Fahrenheit 451 reads like a warning written straight to the present generation about what happens when you let yourself become distracted. It confronts how our media can be manipulated and abused, and how dangerous an 'oblivious' attitude really is. The author said in an interview it's less about a world banning books, and more about people giving them up on their own for TV."
   },
   {
     "title": "The Picture of Dorian Gray",
     "author": "Oscar Wilde",
-    "year": 1850,
-    "genre": "Gothic",
+    "year": 1890,
+    "genre": "Gothic/ philosophical",
     "pages": 320,
     "country": "Ireland/ England",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
+    "themes": [
+      "Vanity",
+      "Aetheticism",
+      "Moral corruptions",
+      "A hidden double life"
+    ],
     "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "A psychological thriller about how far someone will go for what they desire before they lose touch with who they really are. Dorian throws away his soul for beauty, something that doesn't even last. Wilde did the opposite. When this book was thrown back at him in court as proof of his 'immorality,' he stood by it, and he still went to prison for who he loved."
   },
   {
     "title": "The Stranger",
     "author": "Albert Camus",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1942,
+    "genre": "Philosophical/ absurdist fiction",
+    "pages": 123,
     "country": "France",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
+    "themes": [
+      "Absurdism",
+      "Alienation",
+      "Indifference",
+      "Death",
+      "Justice"
+    ],
     "isPublicDomain": false,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "The Stranger is about a man condemned less for what he did than for refusing to fake his feelings. He didn't cry at his mother's funeral, and to everyone around him, that was the real crime. It's strange and it'll make you notice every time you perform an emotion just because it's expected of you."
   },
   {
     "title": "The Shining",
     "author": "Stephen King",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1977,
+    "genre": "Horror",
+    "pages": 450,
     "country": "United States",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
-    "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "themes": [
+      "Addiction",
+      "Isolation",
+      "Family Violence",
+      "Madness"
+    ],
+    "isPublicDomain": false,
+    "whyItMatters": "the real horror is watching a man's anger and addiction eat him alive while the people who love him have nowhere to run. King was actually writing about his own demons. It's a reminder that the monster you refuse to look at in yourself doesn't just stay small."
   },
   {
-    "title": "A Brave New World",
+    "title": "Brave New World",
     "author": "Aldous Huxley",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1932,
+    "genre": "Dystopian/ Sci-fi",
+    "pages": 270,
     "country": "England",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
-    "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "themes": [
+      "Control through pleasure",
+      "Technology",
+      "Happiness vs truth",
+      "Individuality"
+    ],
+    "isPublicDomain": false,
+    "whyItMatters": "Every other dystopia rules with fear. Brave New World rules with comfort: endless pleasure, endless distraction, a pill for every bad feeling. Nobody in it even wants to escape, and that's what makes it terrifying. "
   },
   {
     "title": "Hamlet",
     "author": "William Shakespear",
-    "year": 1850,
+    "year": 1600,
     "genre": "Tragedy, Drama",
-    "pages": 320,
+    "pages": 200,
     "country": "England",
     "coverId": 12345678,
-    "themes": ["Revenge", "moral", "corruption", "madness", "mortality", "indecision"],
+    "themes": [
+      "Revenge",
+      "moral",
+      "corruption",
+      "madness",
+      "mortality",
+      "indecision"
+    ],
     "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "Anyone who's ever overthought their way out of doing the right thing will see themselves in Hamlet. It explores morrals and heavy topics of grief. Out of one of Shakspeas own darkest times we have a story that delives some of the Shakespears' most quoted works. "
   },
   {
     "title": "Wuthering Heights",
     "author": "Emily Brontë",
-    "year": 1850,
+    "year": 1847,
     "genre": "Gothic Fiction, Romance",
-    "pages": 320,
+    "pages": 350,
     "country": "England",
     "coverId": 12345678,
-    "themes": ["Obsessive love", "revenge", "social class", "generational trauma"],
+    "themes": [
+      "Obsessive love",
+      "revenge",
+      "social class",
+      "nature vs civilization"
+    ],
     "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "A story on generation pain, and calssism. Although commonly considered a 'love story', it takes a brutal, honest look at how hurt gets passed down until someone finally breaks the cycle. Emily Brontë had to publish it under a man's name, and it still feels wilder than anything else from its time."
   },
   {
     "title": "East of Eaden",
     "author": "John Steinbeck",
-    "year": 1850,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1952,
+    "genre": "Literary fiction",
+    "pages": 600,
     "country": "United States",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
-    "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "themes": [
+      "Good vs evil",
+      "Free will",
+      "Father and sons",
+      "Cain and Abel"
+    ],
+    "isPublicDomain": false,
+    "whyItMatters": " Famously a retelling of Cain and Able, this store grapples 'timshel: 'thou mayest'. Your family, your past, and the things you wre raise dto belive shape you, but it is yourself who ultimatly has the final say. "
   },
   {
     "title": "Carmilla",
     "author": "Sheridan Le Fanu",
-    "year": 1872,
-    "genre": "Gothic",
-    "pages": 320,
+    "year": 1871,
+    "genre": "Gothic Horror",
+    "pages": 86,
     "country": "Ireland",
     "coverId": 12345678,
-    "themes": ["memory", "ambition", "loss"],
+    "themes": [
+      "female desire",
+      "Predation",
+      "The uncanny",
+      "Innocence corrupted"
+    ],
     "isPublicDomain": true,
-    "whyItMatters": "lorem ipsum dolor sit amet consectetur adipiscing elit proident lorem nam autem labore ut in magna at dignissimos sint et et officia qui sit possimus nulla proident fugiat nostrud sunt quibusdam sed quo sint proident laborum similique et expedita eum et ad ducimus dolor aliqua nulla laborum velit aliqua do"
+    "whyItMatters": "One of the first dipiction of sappic love and control we have in literture, Carmilla is the original 'Dracula' that gave ???? and other media the first dipiction of vampires in ways that still aprea in our media today."
   }
 ]
