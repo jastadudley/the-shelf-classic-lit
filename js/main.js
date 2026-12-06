@@ -38,6 +38,7 @@ results.addEventListener("click", async (event) => {
     <img src="https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg" alt="Cover of ${book.title}.">
     <h3>From Wikipedia</h3>
     <p class="wiki-summary"> ${summary}</p>
+    <button type="button" id="save-button">Add to Reading List</button>
     `;
 });
 
