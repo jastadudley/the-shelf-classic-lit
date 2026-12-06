@@ -1,5 +1,6 @@
 import { searchBooks } from "./open-library.js";
 import { getWikiSummary } from "./wiki.js";
+import { getReadingList, saveReadingList } from "./saved-info.js";
 
 const form = document.querySelector("#search-form");
 const input = document.querySelector("#search-input");
@@ -9,6 +10,7 @@ const hero = document.querySelector(".hero");
 
 let currentBooks = [];
 let currentFeatured;
+let currentBook;
 
 form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -29,6 +31,7 @@ results.addEventListener("click", async (event) => {
         return;
     }
     const book = currentBooks[button.dataset.index];
+    currentBook = book;
     const summary = await getWikiSummary(book.title) || "No Wikipedia summary found for this book."; // Error handling
 
     details.innerHTML = `
@@ -69,6 +72,8 @@ async function loadFeatured() {
     }
 };
 
+// Pulls the month and hard coaded Featured Book JSON
+// Displays the featured book's more detailed Wikipedia page
 loadFeatured();
 
 hero.addEventListener("click", async (event) => {
@@ -82,4 +87,17 @@ hero.addEventListener("click", async (event) => {
     <h3>From Wikipedia</h3>
     <p class="wiki-summary">${summary}</p>
     `;
+});
+
+// Waits for the Saved button to be clicked
+// Saves the book to local storage
+details.addEventListener("click", (event) => {
+    const button = event.target.closest("#save-button");
+    if (!button) {
+        return;
+    }
+    const list = getReadingList();
+    list.push({ title: currentBook.title, author: currentBook.author_name[0], coverId: currentBook.cover_i });
+    saveReadingList(list);
+    button.textContent = "Saved!";
 });
