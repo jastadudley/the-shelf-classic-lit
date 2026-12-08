@@ -6,7 +6,7 @@
     "genre": "Transgressive/ Satirical fiction",
     "pages": 210,
     "country": "United States",
-    "coverId": 12345678,
+    "coverId": 7890578,
     "themes": [
       "masculinity",
       "consumerism",
@@ -23,7 +23,7 @@
     "genre": "Dystopian/ sci-fi",
     "pages": 250,
     "country": "United States",
-    "coverId": 12345678,
+    "coverId": 12993656,
     "themes": [
       "censorship",
       "conformity",
@@ -40,7 +40,7 @@
     "genre": "Gothic/ philosophical",
     "pages": 320,
     "country": "Ireland/ England",
-    "coverId": 12345678,
+    "coverId": 14314858,
     "themes": [
       "Vanity",
       "Aetheticism",
@@ -57,7 +57,7 @@
     "genre": "Philosophical/ absurdist fiction",
     "pages": 123,
     "country": "France",
-    "coverId": 12345678,
+    "coverId": 4124418,
     "themes": [
       "Absurdism",
       "Alienation",
@@ -75,7 +75,7 @@
     "genre": "Horror",
     "pages": 450,
     "country": "United States",
-    "coverId": 12345678,
+    "coverId": 12376585,
     "themes": [
       "Addiction",
       "Isolation",
@@ -92,7 +92,7 @@
     "genre": "Dystopian/ Sci-fi",
     "pages": 270,
     "country": "England",
-    "coverId": 12345678,
+    "coverId": 8231823,
     "themes": [
       "Control through pleasure",
       "Technology",
@@ -104,12 +104,12 @@
   },
   {
     "title": "Hamlet",
-    "author": "William Shakespear",
+    "author": "William Shakespeare",
     "year": 1600,
     "genre": "Tragedy, Drama",
     "pages": 200,
     "country": "England",
-    "coverId": 12345678,
+    "coverId": 8281954,
     "themes": [
       "Revenge",
       "moral",
@@ -128,7 +128,7 @@
     "genre": "Gothic Fiction, Romance",
     "pages": 350,
     "country": "England",
-    "coverId": 12345678,
+    "coverId": 12818862,
     "themes": [
       "Obsessive love",
       "revenge",
@@ -145,7 +145,7 @@
     "genre": "Literary fiction",
     "pages": 600,
     "country": "United States",
-    "coverId": 12345678,
+    "coverId": 11386937,
     "themes": [
       "Good vs evil",
       "Free will",
@@ -162,7 +162,7 @@
     "genre": "Gothic Horror",
     "pages": 86,
     "country": "Ireland",
-    "coverId": 12345678,
+    "coverId": 973851,
     "themes": [
       "female desire",
       "Predation",
