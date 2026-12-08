@@ -37,7 +37,9 @@ nav a {
     display: inline-block;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: var(--font-headline);
 }
 
@@ -78,4 +80,20 @@ p {
     background-color: white;
 }
 
-/* utility classes */
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#book-details>*,
+#reading-list li {
+    animation: fadeIn 0.8s ease-in;
+}
