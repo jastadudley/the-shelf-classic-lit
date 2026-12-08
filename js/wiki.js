@@ -8,7 +8,7 @@ export async function getWikiSummary(title){
         }
         const data = await response.json();
         return data.query.pages[0].extract;
-    } catch (error) {//error handling
-        consol.error("There was a problem fetching the summary:", error);
+    } catch {//error handling
+        return undefined; // main.js shows error message
     }
 }

@@ -67,12 +67,12 @@ async function loadFeatured() {
         <button type="button">Learn more</button>
         `;
     }
-    catch (error) {
-        console.error("There was a problem fetching the featured books:", error);
+    catch { // Error handling
+        hero.innerHTML = "<p>The featured book couldn't load right now.</p>";
     }
 };
 
-// Pulls the month and hard coaded Featured Book JSON
+// Pulls the month and hard coded Featured Book JSON
 // Displays the featured book's more detailed Wikipedia page
 loadFeatured();
 

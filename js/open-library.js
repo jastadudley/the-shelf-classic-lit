@@ -6,7 +6,7 @@ export async function searchBooks(term){
         }
         const data = await response.json();
         return data.docs;
-    } catch (error) {
-        console.error("There was a problem fetching the books:", error);
+    } catch { // Error handling
+        return []; // An empty list will return no results instead of crashing
     }
 }
