@@ -3,13 +3,16 @@ const shelf = document.querySelector("#reading-list");
 
 function showReadingList() {
     const list = getReadingList();
-    shelf.innerHTML = list.map((book, index) => `
-    <li> 
-    <img src="https://covers.openlibrary.org/b/id/${book.coverId}-M.jpg" alt="Cover of ${book.title}.">
-    <h3>${book.title}</h3>
-    <p>${book.author}</p>
-    <button type="button" data-index="${index}">Remove</button>
-    </li>`).join("");
+    shelf.innerHTML = list.map((book, index) => {
+        const coverUrl = book.coverId ? `https://covers.openlibrary.org/b/id/${book.coverId}-M.jpg` : "./images/no-cover.webp";
+        return `
+        <li>
+        <img src="${coverUrl}" alt="Cover of ${book.title}.">
+        <h3>${book.title}</h3>
+        <p>${book.author}</p>
+        <button type="button" data-index="${index}">Remove</button>
+        </li>`;
+    }).join("");
 }
 
 shelf.addEventListener("click", (event) => {

@@ -33,12 +33,12 @@ results.addEventListener("click", async (event) => {
     const book = currentBooks[button.dataset.index];
     currentBook = book;
     const summary = await getWikiSummary(book.title) || "No Wikipedia summary found for this book."; // Error handling
-
+    const coverUrl = book.cover_i ? `https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg` : "./images/no-cover.webp";
     details.innerHTML = `
     <h2>${book.title}</h2>
-    <p>${book.author_name[0]}</p>
+    <p>${book.author_name?.[0] || "Unknown author"}</p>
     <p>${book.first_publish_year}</p>
-    <img src="https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg" alt="Cover of ${book.title}.">
+    <img src="${coverUrl}" alt="Cover of ${book.title}.">
     <h3>From Wikipedia</h3>
     <p class="wiki-summary"> ${summary}</p>
     <button type="button" id="save-button">Add to Reading List</button>
@@ -97,7 +97,7 @@ details.addEventListener("click", (event) => {
         return;
     }
     const list = getReadingList();
-    list.push({ title: currentBook.title, author: currentBook.author_name[0], coverId: currentBook.cover_i });
+    list.push({ title: currentBook.title, author: currentBook.author_name?.[0] || "Unknown author", coverId: currentBook.cover_i });
     saveReadingList(list);
     button.textContent = "Saved!";
 });
