@@ -20,6 +20,14 @@ form.addEventListener("submit", async (event) => {
     }
     const books = await searchBooks(term);
     currentBooks = books;
+
+    // If the user searches for a title that doesn't exist
+    // Interface lets them know that nothing exists and prompts another search
+    if (books.length === 0) {
+        results.innerHTML = "<p>Nothing's been written...yet ;) Try another title.</p>";
+        return;
+    }
+
     results.innerHTML = books.map((book, index) => `<li><button type="button" data-index="${index}">${book.title}</button></li>`).join("");
 });
 
