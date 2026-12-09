@@ -45,25 +45,72 @@ img:hover {
     transform: scale(1.03); 
 }
 
+/* Webpage's title*/
 header {
     display: flex;
     justify-content: space-between;
-    padding: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem 2.5rem;
+}
+
+header h1 {
+    font-size: 3rem;
 }
 
 p {
     padding: 0.75rem;
 }
 
-main { 
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Search bar */
+#search-form {
+    display: flex;
+    gap: 0.5rem;
+    width: min(90%, 1000px);
+    margin: 3rem auto;
+}
+
+#search-input {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    font-size: var(--large-font);
+    border-radius: 999px;
+    border: none;
+}
+
+#search-form button {
+    padding: 1rem 1.5rem;
+    border-radius: 999px;
+    border: none;
+    font-size: var(--large-font);
+}
+
+/* Featured book card */
+.hero,
+#book-details {
     max-width: 70ch;
-    margin: 0 auto; 
+}
+
+.hero {
+    border: 1px solid var(--secondary-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 2rem;
 }
 
 nav a {
-    padding: 0.5rem;
+    padding: 0.5rem 1.25rem;
     display: inline-block;
     transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: var(--large-font);
+    border-radius: 999px;
 }
 
 nav a[aria-current="page"] {
@@ -72,7 +119,31 @@ nav a[aria-current="page"] {
 }
 
 nav ul { 
-    list-style: none; 
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+/* General button styling */
+button {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    padding: 0.5rem 1.25rem;
+    border: none;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Search result styling */
+#search-results {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
 }
 
 /* Hover effects */
