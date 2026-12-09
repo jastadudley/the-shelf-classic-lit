@@ -90,6 +90,7 @@ async function loadFeatured() {
 // Displays the featured book's more detailed Wikipedia page
 loadFeatured();
 
+// Shows the Wikipedia summery in a 'Learn more' button
 hero.addEventListener("click", async (event) => {
     const button = event.target.closest("button");
     if (!button) {
