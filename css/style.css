@@ -30,13 +30,6 @@ a {
     color: var(--secondary-color);
 }
 
-
-
-nav a {
-    padding: 0.5rem;
-    display: inline-block;
-}
-
 h1,
 h2,
 h3 {
@@ -45,6 +38,11 @@ h3 {
 
 img {
     max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+img:hover { 
+    transform: scale(1.03); 
 }
 
 header {
@@ -55,6 +53,66 @@ header {
 
 p {
     padding: 0.75rem;
+}
+
+main { 
+    max-width: 70ch;
+    margin: 0 auto; 
+}
+
+nav a {
+    padding: 0.5rem;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a[aria-current="page"] {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+nav ul { 
+    list-style: none; 
+}
+
+/* Hover effects */
+button {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--second-accent-color);
+    color: var(--secondary-color);
+}
+
+nav a:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Theme pill tags */
+.theme-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0.75rem;
+}
+
+.theme-tags li {
+    background-color: var(--second-accent-color);
+    color: var(--secondary-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: var(--small-font);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-tags li:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
 }
 
 /* Wiki Summary styling */

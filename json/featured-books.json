@@ -8,10 +8,10 @@
     "country": "United States",
     "coverId": 7890578,
     "themes": [
-      "masculinity",
-      "consumerism",
-      "identity",
-      "self-distruction"
+      "Masculinity",
+      "Consumerism",
+      "Identity",
+      "Self-Distruction"
     ],
     "isPublicDomain": false,
     "whyItMatters": "Fight Club captures the rage of being promised a life you were never going to get. It's fantastically written, with dry, violent humor, an unreliable narrator, and a selfish fuel that makes you want to burn down everything you were never allowed to have. Read it closely and it teaches you to question whoever is telling the story, because the rebellion it sells you turns into just another cult."
@@ -25,13 +25,13 @@
     "country": "United States",
     "coverId": 12993656,
     "themes": [
-      "censorship",
-      "conformity",
-      "mass media",
-      "Teh value of books"
+      "Censorship",
+      "Conformity",
+      "Mass Media",
+      "The Value of Books"
     ],
     "isPublicDomain": false,
-    "whyItMatters": " Fahrenheit 451 reads like a warning written straight to the present generation about what happens when you let yourself become distracted. It confronts how our media can be manipulated and abused, and how dangerous an 'oblivious' attitude really is. The author said in an interview it's less about a world banning books, and more about people giving them up on their own for TV."
+    "whyItMatters": "Fahrenheit 451 reads like a warning written straight to the present generation about what happens when you let yourself become distracted. It confronts how our media can be manipulated and abused, and how dangerous an 'oblivious' attitude really is. The author said in an interview it's less about a world banning books, and more about people giving them up on their own for TV."
   },
   {
     "title": "The Picture of Dorian Gray",
@@ -43,9 +43,9 @@
     "coverId": 14314858,
     "themes": [
       "Vanity",
-      "Aetheticism",
-      "Moral corruptions",
-      "A hidden double life"
+      "Aestheticism",
+      "Moral Corruptions",
+      "Hidden Double Life"
     ],
     "isPublicDomain": true,
     "whyItMatters": "A psychological thriller about how far someone will go for what they desire before they lose touch with who they really are. Dorian throws away his soul for beauty, something that doesn't even last. Wilde did the opposite. When this book was thrown back at him in court as proof of his 'immorality,' he stood by it, and he still went to prison for who he loved."
@@ -83,7 +83,7 @@
       "Madness"
     ],
     "isPublicDomain": false,
-    "whyItMatters": "the real horror is watching a man's anger and addiction eat him alive while the people who love him have nowhere to run. King was actually writing about his own demons. It's a reminder that the monster you refuse to look at in yourself doesn't just stay small."
+    "whyItMatters": "The real horror is watching a man's anger and addiction eat him alive while the people who love him have nowhere to run. King was actually writing about his own demons. It's a reminder that the monster you refuse to look at in yourself doesn't just stay small."
   },
   {
     "title": "Brave New World",
@@ -94,13 +94,13 @@
     "country": "England",
     "coverId": 8231823,
     "themes": [
-      "Control through pleasure",
+      "Control Through Pleasure",
       "Technology",
-      "Happiness vs truth",
+      "Happiness vs Truth",
       "Individuality"
     ],
     "isPublicDomain": false,
-    "whyItMatters": "Every other dystopia rules with fear. Brave New World rules with comfort: endless pleasure, endless distraction, a pill for every bad feeling. Nobody in it even wants to escape, and that's what makes it terrifying. "
+    "whyItMatters": "Every other dystopia rules with fear. Brave New World rules with comfort: endless pleasure, endless distraction, a pill for every bad feeling. Nobody in it even wants to escape, and that's what makes it terrifying."
   },
   {
     "title": "Hamlet",
@@ -112,14 +112,14 @@
     "coverId": 8281954,
     "themes": [
       "Revenge",
-      "moral",
-      "corruption",
-      "madness",
-      "mortality",
-      "indecision"
+      "Moral",
+      "Corruption",
+      "Madness",
+      "Morality",
+      "Indecision"
     ],
     "isPublicDomain": true,
-    "whyItMatters": "Anyone who's ever overthought their way out of doing the right thing will see themselves in Hamlet. It explores morrals and heavy topics of grief. Out of one of Shakspeas own darkest times we have a story that delives some of the Shakespears' most quoted works. "
+    "whyItMatters": "Anyone who's ever overthought their way out of doing the right thing will see themselves in Hamlet. It explores morrals and heavy topics of grief. Out of one of Shakespeare's own darkest times we have a story that delivers some of Shakespeare's most quoted works."
   },
   {
     "title": "Wuthering Heights",
@@ -130,13 +130,13 @@
     "country": "England",
     "coverId": 12818862,
     "themes": [
-      "Obsessive love",
-      "revenge",
-      "social class",
-      "nature vs civilization"
+      "Obsessive Love",
+      "Revenge",
+      "Social Class",
+      "Nature vs Civilization"
     ],
     "isPublicDomain": true,
-    "whyItMatters": "A story on generation pain, and calssism. Although commonly considered a 'love story', it takes a brutal, honest look at how hurt gets passed down until someone finally breaks the cycle. Emily Brontë had to publish it under a man's name, and it still feels wilder than anything else from its time."
+    "whyItMatters": "A story on generational pain, and classism. Although commonly considered a 'love story', it takes a brutal, honest look at how hurt gets passed down until someone finally breaks the cycle. Emily Brontë had to publish it under a man's name, and it still feels wilder than anything else from its time."
   },
   {
     "title": "East of Eaden",
@@ -147,13 +147,13 @@
     "country": "United States",
     "coverId": 11386937,
     "themes": [
-      "Good vs evil",
-      "Free will",
-      "Father and sons",
+      "Good vs Evil",
+      "Free Will",
+      "Father and Son",
       "Cain and Abel"
     ],
     "isPublicDomain": false,
-    "whyItMatters": " Famously a retelling of Cain and Able, this store grapples 'timshel: 'thou mayest'. Your family, your past, and the things you wre raise dto belive shape you, but it is yourself who ultimatly has the final say. "
+    "whyItMatters": " Famously a retelling of Cain and Abel, this story grapples 'timshel' ('thou mayest'). Your family, your past, and the things you were raised to believe shape you, but it is yourself who ultimately has the final say."
   },
   {
     "title": "Carmilla",
@@ -164,12 +164,12 @@
     "country": "Ireland",
     "coverId": 973851,
     "themes": [
-      "female desire",
+      "Female Desire",
       "Predation",
-      "The uncanny",
-      "Innocence corrupted"
+      "The Uncanny",
+      "Innocence Corrupted"
     ],
     "isPublicDomain": true,
-    "whyItMatters": "One of the first dipiction of sappic love and control we have in literture, Carmilla is the original 'Dracula' that gave ???? and other media the first dipiction of vampires in ways that still aprea in our media today."
+    "whyItMatters": "One of the first examples of sappic love and control we have in literature, Carmilla is the original 'Dracula' that gave Bram Stoker and other media the first depiction of vampires in ways that still appear in our media today."
   }
 ]

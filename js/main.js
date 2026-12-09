@@ -70,6 +70,7 @@ async function loadFeatured() {
         <p>${featuredBook.title}</p>
         <p>${featuredBook.author}</p>
         <p>${featuredBook.year}</p>
+        <ul class="theme-tags">${featuredBook.themes.map((theme) => `<li>${theme}</li>`).join("")}</ul>
         <img src="https://covers.openlibrary.org/b/id/${featuredBook.coverId}-M.jpg" alt="Cover of ${featuredBook.title}.">
         <p>${featuredBook.whyItMatters}</p>
         <button type="button">Learn more</button>
