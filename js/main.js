@@ -1,17 +1,22 @@
+// Import API helpers and local storage
 import { searchBooks } from "./open-library.js";
 import { getWikiSummary } from "./wiki.js";
 import { getReadingList, saveReadingList } from "./saved-info.js";
 
+// Grabs the page elements
 const form = document.querySelector("#search-form");
 const input = document.querySelector("#search-input");
 const results = document.querySelector("#search-results");
 const details = document.querySelector("#book-details");
 const hero = document.querySelector(".hero");
 
+// Pulls current results of each function
 let currentBooks = [];
 let currentFeatured;
 let currentBook;
 
+// Waits for main 'search bar' event
+// Lists results as buttons
 form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const term = input.value.trim();
@@ -21,7 +26,7 @@ form.addEventListener("submit", async (event) => {
     const books = await searchBooks(term);
     currentBooks = books;
 
-    // If the user searches for a title that doesn't exist
+    // Error handling-esk: If the user searches for a title that doesn't exist
     // Interface lets them know that nothing exists and prompts another search
     if (books.length === 0) {
         results.innerHTML = "<p>Nothing's been written...yet ;) Try another title.</p>";
